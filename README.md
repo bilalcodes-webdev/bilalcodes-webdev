@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋 I'm Bilal
 
-<!--
-**bilalcodes-webdev/bilalcodes-webdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 MERN Stack Developer | React • Next.js • Express • Prisma
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on: Full-stack web apps with auth, dashboards, APIs
+- 🌱 I’m learning: Advanced Next.js 14 and backend security
+- 💬 Ask me about: React, JWT Auth, Clerk, Prisma, Supabase
+- 📫 How to reach me: bilal.webdev@gmail.com
+- ⚡ Fun fact: I love debugging more than I should.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+- **Frontend:** React, Next.js, Tailwind
+- **Backend:** Express.js, Node.js, Prisma
+- **Database:** PostgreSQL, MongoDB, Supabase
+- **Auth:** Clerk, JWT
+- **Deployment:** Vercel, Render
+
+---
+
+### 📈 GitHub Stats
+
+![Bilal's GitHub stats](https://github-readme-stats.vercel.app/api?username=bilalcodes-webdev&show_icons=true&theme=radical)
